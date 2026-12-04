@@ -1,0 +1,54 @@
+{
+  "name": "@cdyun/ui",
+  "version": "5.7.0",
+  "homepage": "https://github.com/cdyun303/web-skeleton.git",
+  "bugs": "https://github.com/cdyun303/web-skeleton.git/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cdyun303/web-skeleton.git",
+    "directory": "packages/@cdyun/hooks"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "cdyun",
+    "email": "121625706@qq.com",
+    "url": "https://github.com/cdyun303"
+  },
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "@cdyun/icons": "workspace:*",
+    "@codemirror/lang-json": "catalog:",
+    "@codemirror/state": "catalog:",
+    "@codemirror/theme-one-dark": "catalog:",
+    "@codemirror/view": "catalog:",
+    "@vben-core/composables": "workspace:*",
+    "@vben-core/form-ui": "workspace:*",
+    "@vben-core/icons": "workspace:*",
+    "@vben-core/popup-ui": "workspace:*",
+    "@vben-core/preferences": "workspace:*",
+    "@vben-core/shadcn-ui": "workspace:*",
+    "@vben-core/shared": "workspace:*",
+    "@vben-core/typings": "workspace:*",
+    "@vben/hooks": "workspace:*",
+    "@vben/icons": "workspace:*",
+    "@vben/locales": "workspace:*",
+    "@vben/plugins": "workspace:*",
+    "@vben/preferences": "workspace:*",
+    "@vben/types": "workspace:*",
+    "@vben/utils": "workspace:*",
+    "@vueuse/core": "catalog:",
+    "@vueuse/integrations": "catalog:",
+    "codemirror": "catalog:",
+    "vue": "catalog:",
+    "vue-router": "catalog:"
+  }
+}

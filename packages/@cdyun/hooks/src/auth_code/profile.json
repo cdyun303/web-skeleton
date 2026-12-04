@@ -1,0 +1,50 @@
+{
+  "user": {
+    "title": "基本信息",
+    "list": {
+      "name": "基本信息页面",
+      "code": "admin:profile:user:list"
+    },
+    "update": {
+      "name": "基本信息更新",
+      "code": "admin:profile:user:update"
+    }
+  },
+  "security": {
+    "title": "安全设置",
+    "list": {
+      "name": "安全设置页面",
+      "code": "admin:profile:security:list"
+    },
+    "update": {
+      "name": "安全设置更新",
+      "code": "admin:profile:security:update"
+    }
+  },
+  "log": {
+    "title": "个人日志",
+    "list": {
+      "name": "个人日志列表",
+      "code": "admin:profile:log:list"
+    }
+  },
+  "notice": {
+    "title": "用户站内信",
+    "list": {
+      "name": "站内信列表",
+      "code": "admin:profile:notice:list"
+    },
+    "detail": {
+      "name": "站内信详情",
+      "code": "admin:profile:notice:detail"
+    },
+    "read": {
+      "name": "站内信已读",
+      "code": "admin:profile:notice:read"
+    },
+    "delete": {
+      "name": "站内信删除",
+      "code": "admin:profile:notice:delete"
+    }
+  }
+}

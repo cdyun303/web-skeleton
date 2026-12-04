@@ -1,0 +1,43 @@
+{
+  "engine": ["InnoDB", "MyISAM", "MEMORY"],
+  "collation": {
+    "utf8mb4": [
+      "utf8mb4_0900_ai_ci",
+      "utf8mb4_general_ci",
+      "utf8mb4_unicode_ci",
+      "utf8mb4_bin"
+    ],
+    "utf8mb3": ["utf8mb3_unicode_ci", "utf8mb3_general_ci", "utf8mb3_bin"],
+    "gb2312": ["gb2312_chinese_ci", "gb2312_bin"],
+    "gbk": ["gbk_chinese_ci", "gbk_bin"],
+    "ascii": ["ascii_general_ci", "ascii_bin"]
+  },
+  "type": [
+    "integer",
+    "string",
+    "text",
+    "date",
+    "enum",
+    "float",
+    "tinyInteger",
+    "smallInteger",
+    "mediumInteger",
+    "bigInteger",
+    "unsignedInteger",
+    "unsignedTinyInteger",
+    "unsignedSmallInteger",
+    "unsignedMediumInteger",
+    "unsignedBigInteger",
+    "decimal",
+    "double",
+    "mediumText",
+    "longText",
+    "dateTime",
+    "time",
+    "timestamp",
+    "char",
+    "binary",
+    "json"
+  ],
+  "key_type": ["unique", "normal"]
+}

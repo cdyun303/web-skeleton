@@ -1,0 +1,9 @@
+{
+  "upload": {
+    "title": "附加权限",
+    "move": {
+      "name": "上传接口",
+      "code": "admin:core:upload:move"
+    }
+  }
+}

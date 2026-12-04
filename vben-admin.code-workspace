@@ -61,6 +61,18 @@
       "path": "internal/vite-config"
     },
     {
+      "name": "@cdyun/ui",
+      "path": "packages/@cdyun/ui"
+    },
+    {
+      "name": "@cdyun/icons",
+      "path": "packages/@cdyun/icons"
+    },
+    {
+      "name": "@cdyun/hooks",
+      "path": "packages/@cdyun/hooks"
+    },
+    {
       "name": "@vben-core/design",
       "path": "packages/@core/base/design"
     },

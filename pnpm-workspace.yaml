@@ -2,6 +2,7 @@ packages:
   - internal/*
   - internal/lint-configs/*
   - packages/*
+  - packages/@cdyun/*
   - packages/@core/base/*
   - packages/@core/ui-kit/*
   - packages/@core/forward/*
@@ -43,6 +44,10 @@ catalog:
   '@changesets/cli': ^3.0.3
   '@changesets/git': ^4.0.1
   '@clack/prompts': ^1.8.1
+  '@codemirror/lang-json': ^6.0.1
+  '@codemirror/state': ^6.7.6
+  '@codemirror/theme-one-dark': ^6.1.2
+  '@codemirror/view': ^6.43.15
   '@commitlint/cli': ^21.2.4
   '@commitlint/config-conventional': ^21.2.4
   '@ctrl/tinycolor': ^4.2.1
@@ -98,7 +103,6 @@ catalog:
   '@vueuse/integrations': ^15.0.0
   '@vueuse/motion': ^3.0.3
   '@vxe-ui/core': ^4.5.2
-  ant-design-vue: ^4.2.6
   antdv-next: ^1.4.5
   archiver: ^8.0.0
   axios: ^1.18.1
@@ -109,6 +113,7 @@ catalog:
   circular-dependency-scanner: ^3.0.1
   class-variance-authority: ^0.7.1
   clsx: ^2.1.1
+  codemirror: ^6.0.1
   commitlint-plugin-function-rules: ^5.0.1
   consola: ^3.4.2
   cross-env: ^10.1.0

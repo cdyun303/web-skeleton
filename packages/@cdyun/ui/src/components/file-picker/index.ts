@@ -1,0 +1,2 @@
+export { default as FilePicker } from './file-picker.vue';
+export type { FilePickerProps } from './types';

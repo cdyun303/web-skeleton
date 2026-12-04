@@ -1,0 +1,109 @@
+{
+  "user": {
+    "title": "用户管理",
+    "list": {
+      "name": "用户列表",
+      "code": "admin:system:user:list"
+    },
+    "add": {
+      "name": "用户添加",
+      "code": "admin:system:user:add"
+    },
+    "update": {
+      "name": "用户更新",
+      "code": "admin:system:user:update"
+    },
+    "delete": {
+      "name": "用户删除",
+      "code": "admin:system:user:delete"
+    }
+  },
+  "role": {
+    "title": "角色管理",
+    "list": {
+      "name": "角色列表",
+      "code": "admin:system:role:list"
+    },
+    "rules": {
+      "name": "权限列表",
+      "code": "admin:system:role:rules"
+    },
+    "add": {
+      "name": "角色添加",
+      "code": "admin:system:role:add"
+    },
+    "update": {
+      "name": "角色更新",
+      "code": "admin:system:role:update"
+    },
+    "delete": {
+      "name": "角色删除",
+      "code": "admin:system:role:delete"
+    },
+    "perm": {
+      "name": "角色授权",
+      "code": "admin:system:role:perm"
+    }
+  },
+  "menu": {
+    "title": "菜单管理",
+    "list": {
+      "name": "菜单列表",
+      "code": "admin:system:menu:list"
+    },
+    "add": {
+      "name": "菜单添加",
+      "code": "admin:system:menu:add"
+    },
+    "update": {
+      "name": "菜单更新",
+      "code": "admin:system:menu:update"
+    },
+    "delete": {
+      "name": "菜单删除",
+      "code": "admin:system:menu:delete"
+    }
+  },
+  "dept": {
+    "title": "部门管理",
+    "list": {
+      "name": "部门列表",
+      "code": "admin:system:dept:list"
+    },
+    "add": {
+      "name": "部门添加",
+      "code": "admin:system:dept:add"
+    },
+    "update": {
+      "name": "部门更新",
+      "code": "admin:system:dept:update"
+    },
+    "delete": {
+      "name": "部门删除",
+      "code": "admin:system:dept:delete"
+    }
+  },
+  "crontab": {
+    "title": "定时任务",
+    "list": {
+      "name": "任务列表",
+      "code": "admin:system:crontab:list"
+    },
+    "add": {
+      "name": "任务添加",
+      "code": "admin:system:crontab:add"
+    },
+    "update": {
+      "name": "任务更新",
+      "code": "admin:system:crontab:update"
+    },
+    "delete": {
+      "name": "任务删除",
+      "code": "admin:system:crontab:delete"
+    },
+    "log": {
+      "name": "任务日志",
+      "code": "admin:system:crontab:log"
+    }
+  }
+}

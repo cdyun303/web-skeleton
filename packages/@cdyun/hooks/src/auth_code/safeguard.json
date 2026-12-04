@@ -1,0 +1,157 @@
+{
+  "config": {
+    "title": "平台设置",
+    "list": {
+      "name": "平台设置列表",
+      "code": "admin:safeguard:config:list"
+    },
+    "add": {
+      "name": "平台设置添加",
+      "code": "admin:safeguard:config:add"
+    },
+    "update": {
+      "name": "平台设置更新",
+      "code": "admin:safeguard:config:update"
+    },
+    "delete": {
+      "name": "平台设置删除",
+      "code": "admin:safeguard:config:delete"
+    },
+    "save_option": {
+      "name": "平台配置保存",
+      "code": "admin:safeguard:config:save_option"
+    }
+  },
+  "configOption": {
+    "title": "平台配置OPTIONS",
+    "list": {
+      "name": "配置列表",
+      "code": "admin:safeguard:configOption:list"
+    },
+    "add": {
+      "name": "配置添加",
+      "code": "admin:safeguard:configOption:add"
+    },
+    "update": {
+      "name": "配置更新",
+      "code": "admin:safeguard:configOption:update"
+    },
+    "delete": {
+      "name": "配置删除",
+      "code": "admin:safeguard:configOption:delete"
+    }
+  },
+  "dict": {
+    "title": "数据字典",
+    "list": {
+      "name": "字典列表",
+      "code": "admin:safeguard:dict:list"
+    },
+    "add": {
+      "name": "字典新增",
+      "code": "admin:safeguard:dict:add"
+    },
+    "update": {
+      "name": "字典编辑",
+      "code": "admin:safeguard:dict:update"
+    },
+    "delete": {
+      "name": "字典删除",
+      "code": "admin:safeguard:dict:delete"
+    }
+  },
+  "dictOption": {
+    "title": "字典配置OPTIONS",
+    "list": {
+      "name": "配置列表",
+      "code": "admin:safeguard:dictOption:list"
+    },
+    "add": {
+      "name": "配置添加",
+      "code": "admin:safeguard:dictOption:add"
+    },
+    "update": {
+      "name": "配置更新",
+      "code": "admin:safeguard:dictOption:update"
+    },
+    "delete": {
+      "name": "配置删除",
+      "code": "admin:safeguard:dictOption:delete"
+    }
+  },
+  "attachment": {
+    "title": "附件管理",
+    "list": {
+      "name": "附件列表",
+      "code": "admin:safeguard:attachment:list"
+    },
+    "update": {
+      "name": "附件编辑",
+      "code": "admin:safeguard:attachment:update"
+    },
+    "batch_update": {
+      "name": "批量编辑",
+      "code": "admin:safeguard:attachment:batch_update"
+    },
+    "delete": {
+      "name": "附件删除",
+      "code": "admin:safeguard:attachment:delete"
+    }
+  },
+  "monitor": {
+    "title": "服务监控",
+    "get": {
+      "name": "监控信息",
+      "code": "admin:safeguard:monitor:get"
+    }
+  },
+  "log": {
+    "title": "系统日志",
+    "list": {
+      "name": "日志列表",
+      "code": "admin:safeguard:log:list"
+    },
+    "delete": {
+      "name": "日志删除",
+      "code": "admin:safeguard:log:delete"
+    }
+  },
+  "mail": {
+    "title": "邮件日志",
+    "list": {
+      "name": "邮件日志列表",
+      "code": "admin:safeguard:mail:list"
+    },
+    "delete": {
+      "name": "邮件日志删除",
+      "code": "admin:safeguard:mail:delete"
+    },
+    "send": {
+      "name": "邮件测试",
+      "code": "admin:safeguard:mail:send"
+    }
+  },
+  "database": {
+    "title": "数据库表",
+    "list": {
+      "name": "库表列表",
+      "code": "admin:safeguard:database:list"
+    },
+    "schema": {
+      "name": "表摘要",
+      "code": "admin:safeguard:database:schema"
+    },
+    "add": {
+      "name": "表添加",
+      "code": "admin:safeguard:database:add"
+    },
+    "update": {
+      "name": "表更新",
+      "code": "admin:safeguard:database:update"
+    },
+    "delete": {
+      "name": "表删除",
+      "code": "admin:safeguard:database:delete"
+    }
+  }
+}
