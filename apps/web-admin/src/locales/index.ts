@@ -2,7 +2,7 @@ import type { Locale } from 'antdv-next/dist/locale/index';
 
 import type { App } from 'vue';
 
-import type { LocaleSetupOptions, SupportedLanguagesType } from '@vben/locales';
+import type { LocaleSetupOptions } from '@vben/locales';
 
 import { ref } from 'vue';
 
@@ -30,7 +30,7 @@ const localesMap = loadLocalesMapFromDir(
  * 这里也可以改造为从服务端获取翻译数据
  * @param lang
  */
-async function loadMessages(lang: SupportedLanguagesType) {
+async function loadMessages(lang: string) {
   const [appLocaleMessages] = await Promise.all([
     localesMap[lang]?.(),
     loadThirdPartyMessage(lang),
@@ -42,7 +42,7 @@ async function loadMessages(lang: SupportedLanguagesType) {
  * 加载第三方组件库的语言包
  * @param lang
  */
-async function loadThirdPartyMessage(lang: SupportedLanguagesType) {
+async function loadThirdPartyMessage(lang: string) {
   await Promise.all([loadAntdLocale(lang), loadDayjsLocale(lang)]);
 }
 
@@ -50,7 +50,7 @@ async function loadThirdPartyMessage(lang: SupportedLanguagesType) {
  * 加载dayjs的语言包
  * @param lang
  */
-async function loadDayjsLocale(lang: SupportedLanguagesType) {
+async function loadDayjsLocale(lang: string) {
   let locale;
   switch (lang) {
     case 'en-US': {
@@ -81,7 +81,7 @@ async function loadDayjsLocale(lang: SupportedLanguagesType) {
  * 加载antd的语言包
  * @param lang
  */
-async function loadAntdLocale(lang: SupportedLanguagesType) {
+async function loadAntdLocale(lang: string) {
   switch (lang) {
     case 'en-US': {
       antdLocale.value = antdEnLocale;

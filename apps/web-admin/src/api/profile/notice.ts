@@ -1,7 +1,6 @@
 import type { Recordable } from '@vben/types';
 
 import type { ProfileType } from '.';
-import type { IdType } from '..';
 
 import { requestClient } from '#/api/request';
 
@@ -20,7 +19,7 @@ export async function getProfileNoticeApi(params: Recordable<any> = {}) {
 /**
  * 用户站内信已读
  */
-export async function readProfileNoticeApi(data: IdType) {
+export async function readProfileNoticeApi(data: Recordable<any> = {}) {
   return requestClient.post('/profile/notice/read', data);
 }
 
@@ -28,6 +27,6 @@ export async function readProfileNoticeApi(data: IdType) {
  * 删除用户站内信
  * @param data
  */
-export async function deleteProfileNoticeApi(data: IdType) {
+export async function deleteProfileNoticeApi(data: Recordable<any> = {}) {
   return requestClient.post('/profile/notice/delete', data);
 }
