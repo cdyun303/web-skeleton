@@ -226,7 +226,7 @@ describe('icon-picker.vue', () => {
   });
 
   it('round-trips selection through the modelValue protocol with a value-protocol input', async () => {
-    // Mimics the web-antd form binding after mapping IconPicker to
+    // Mimics the antd form binding after mapping IconPicker to
     // `modelValue` via modelPropNameMap: the form holds the state and feeds
     // it back through v-model, while the trigger input still speaks the
     // value/onUpdate:value protocol.

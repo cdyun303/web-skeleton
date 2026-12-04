@@ -8,8 +8,7 @@
  * vxe-table / vxe-pc-ui / tippy.js / vue-json-pretty 经共享配置中的
  * 同一插件包入 vxe / lib 层）的普通声明能被工具类与自有组件样式覆盖。
  * !important 声明的层优先级相反；无层普通声明仍优先于所有层内普通声明。
- * ant-design-vue（web-antd）的运行时 CSS-in-JS 不支持层注入，
- * 无对应层名；naive-ui（web-naive）同理。
+ * naive-ui（web-naive）的运行时 CSS-in-JS 不支持层注入，无对应层名。
  * __vitepress_base 是 vitepress 2.x theme-default base.css 自带的层
  * （内含 preflight 拷贝），固定在 base 之前：不列入声明会使其落到
  * utilities 之后，* 重置将反压 antd 层与工具类（仅 docs 存在该层）。
