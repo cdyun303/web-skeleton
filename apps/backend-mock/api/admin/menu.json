@@ -1,0 +1,1336 @@
+[
+  {
+    "meta": {
+      "title": "page.dashboard.title",
+      "icon": "lucide:layout-dashboard",
+      "keepAlive": false,
+      "affixTab": false,
+      "hideInMenu": false,
+      "hideChildrenInMenu": false,
+      "hideInBreadcrumb": false,
+      "hideInTab": false,
+      "order": 1
+    },
+    "id": 1,
+    "pid": 0,
+    "type": "catalog",
+    "name": "Dashboard",
+    "path": "/dashboard",
+    "status": 1,
+    "children": [
+      {
+        "meta": {
+          "title": "page.dashboard.analytics",
+          "keepAlive": false,
+          "affixTab": true,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 0
+        },
+        "id": 2,
+        "pid": 1,
+        "type": "menu",
+        "name": "Analytics",
+        "path": "/dashboard/analytics",
+        "component": "/dashboard/analytics/index",
+        "status": 1,
+        "children": []
+      },
+      {
+        "meta": {
+          "title": "page.dashboard.workspace",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 0
+        },
+        "id": 3,
+        "pid": 1,
+        "type": "menu",
+        "name": "Workspace",
+        "path": "/dashboard/workspace",
+        "component": "/dashboard/workspace/index",
+        "status": 1,
+        "children": []
+      }
+    ]
+  },
+  {
+    "meta": {
+      "title": "profile.menuTitle",
+      "icon": "lucide:user-star",
+      "keepAlive": false,
+      "affixTab": false,
+      "hideInMenu": true,
+      "hideChildrenInMenu": false,
+      "hideInBreadcrumb": true,
+      "hideInTab": true,
+      "order": 10
+    },
+    "id": 4,
+    "pid": 0,
+    "type": "catalog",
+    "name": "Profile",
+    "path": "/profile",
+    "status": 1,
+    "children": [
+      {
+        "meta": {
+          "title": "profile.user.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": true,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": true,
+          "hideInTab": true,
+          "order": 11
+        },
+        "id": 5,
+        "pid": 4,
+        "type": "menu",
+        "name": "ProfileInfo",
+        "path": "/profile/info",
+        "component": "/_core/profile/index",
+        "authCode": "admin:profile:user:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "profile.user.submitTitle",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 6,
+            "pid": 5,
+            "type": "button",
+            "name": "ProfileInfoEdit",
+            "authCode": "admin:profile:user:update",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "profile.security.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": true,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": true,
+          "hideInTab": true,
+          "order": 12
+        },
+        "id": 7,
+        "pid": 4,
+        "type": "menu",
+        "name": "ProfileSecurity",
+        "path": "/profile/security",
+        "component": "/_core/profile/index",
+        "authCode": "admin:profile:security:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "profile.security.submitTitle",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 8,
+            "pid": 7,
+            "type": "button",
+            "name": "ProfileSecurityEdit",
+            "authCode": "admin:profile:security:update",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "profile.notice.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": true,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": true,
+          "hideInTab": true,
+          "order": 13
+        },
+        "id": 9,
+        "pid": 4,
+        "type": "menu",
+        "name": "ProfileNotice",
+        "path": "/profile/notice",
+        "component": "/_core/profile/index",
+        "authCode": "admin:profile:notice:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.detail",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 10,
+            "pid": 9,
+            "type": "button",
+            "name": "ProfileNoticeDetail",
+            "authCode": "admin:profile:notice:detail",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 11,
+            "pid": 9,
+            "type": "button",
+            "name": "ProfileNoticeDelete",
+            "authCode": "admin:profile:notice:delete",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "profile.notice.readBtn",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 12,
+            "pid": 9,
+            "type": "button",
+            "name": "ProfileNoticeRead",
+            "authCode": "admin:profile:notice:read",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "profile.log.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": true,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": true,
+          "hideInTab": true,
+          "order": 99
+        },
+        "id": 13,
+        "pid": 4,
+        "type": "menu",
+        "name": "ProfileLog",
+        "path": "/profile/log",
+        "component": "/_core/profile/index",
+        "authCode": "admin:profile:log:list",
+        "status": 1,
+        "children": []
+      }
+    ]
+  },
+  {
+    "meta": {
+      "title": "page.core.menuTitle",
+      "icon": "lucide:shield-keyhole",
+      "keepAlive": false,
+      "affixTab": false,
+      "hideInMenu": true,
+      "hideChildrenInMenu": false,
+      "hideInBreadcrumb": false,
+      "hideInTab": false,
+      "order": 11
+    },
+    "id": 14,
+    "pid": 0,
+    "type": "catalog",
+    "name": "Permission",
+    "path": "/permission",
+    "status": 1,
+    "children": [
+      {
+        "meta": {
+          "title": "page.core.upload.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 0
+        },
+        "id": 15,
+        "pid": 14,
+        "type": "button",
+        "name": "PermissionUpload",
+        "authCode": "admin:core:upload:move",
+        "status": 1,
+        "children": []
+      }
+    ]
+  },
+  {
+    "meta": {
+      "title": "system.menuTitle",
+      "icon": "lucide:settings",
+      "keepAlive": false,
+      "affixTab": false,
+      "hideInMenu": false,
+      "hideChildrenInMenu": false,
+      "hideInBreadcrumb": false,
+      "hideInTab": false,
+      "order": 20
+    },
+    "id": 16,
+    "pid": 0,
+    "type": "catalog",
+    "name": "SystemSetting",
+    "path": "/system",
+    "status": 1,
+    "children": [
+      {
+        "meta": {
+          "title": "system.user.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 21
+        },
+        "id": 17,
+        "pid": 16,
+        "type": "menu",
+        "name": "SystemUser",
+        "path": "/system/user",
+        "component": "/system/user/list",
+        "authCode": "admin:system:user:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.edit",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 18,
+            "pid": 17,
+            "type": "button",
+            "name": "SystemUserEdit",
+            "authCode": "admin:system:user:update",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.create",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 19,
+            "pid": 17,
+            "type": "button",
+            "name": "SystemUserCreate",
+            "authCode": "admin:system:user:add",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 20,
+            "pid": 17,
+            "type": "button",
+            "name": "SystemUserDelete",
+            "authCode": "admin:system:user:delete",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "system.role.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 22
+        },
+        "id": 21,
+        "pid": 16,
+        "type": "menu",
+        "name": "SystemRole",
+        "path": "/system/role",
+        "component": "/system/role/list",
+        "authCode": "admin:system:role:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.create",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 22,
+            "pid": 21,
+            "type": "button",
+            "name": "SystemRoleCreate",
+            "authCode": "admin:system:role:add",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "system.role.permBtn",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 23,
+            "pid": 21,
+            "type": "button",
+            "name": "SystemRolePerm",
+            "authCode": "admin:system:role:perm",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "system.role.roleRules",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 24,
+            "pid": 21,
+            "type": "button",
+            "name": "SystemRoleRules",
+            "authCode": "admin:system:role:rules",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 26,
+            "pid": 21,
+            "type": "button",
+            "name": "SystemRoleDelete",
+            "authCode": "admin:system:role:delete",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.edit",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 25,
+            "pid": 21,
+            "type": "button",
+            "name": "SystemRoleEdit",
+            "authCode": "admin:system:role:update",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "system.dept.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 23
+        },
+        "id": 27,
+        "pid": 16,
+        "type": "menu",
+        "name": "SystemDept",
+        "path": "/system/dept",
+        "component": "/system/dept/list",
+        "authCode": "admin:system:dept:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.create",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 30,
+            "pid": 27,
+            "type": "button",
+            "name": "SystemDeptCreate",
+            "authCode": "admin:system:dept:add",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 28,
+            "pid": 27,
+            "type": "button",
+            "name": "SystemDeptDelete",
+            "authCode": "admin:system:dept:delete",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.edit",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 29,
+            "pid": 27,
+            "type": "button",
+            "name": "SystemDeptEdit",
+            "authCode": "admin:system:dept:update",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "system.menu.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 24
+        },
+        "id": 31,
+        "pid": 16,
+        "type": "menu",
+        "name": "SystemMenu",
+        "path": "/system/menu",
+        "component": "/system/menu/list",
+        "authCode": "admin:system:menu:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.create",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 32,
+            "pid": 31,
+            "type": "button",
+            "name": "SystemMenuCreate",
+            "authCode": "admin:system:menu:add",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.edit",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 33,
+            "pid": 31,
+            "type": "button",
+            "name": "SystemMenuEdit",
+            "authCode": "admin:system:menu:update",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 34,
+            "pid": 31,
+            "type": "button",
+            "name": "SystemMenuDelete",
+            "authCode": "admin:system:menu:delete",
+            "status": 1,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "meta": {
+      "title": "safeguard.menuTitle",
+      "icon": "lucide:wrench",
+      "keepAlive": false,
+      "affixTab": false,
+      "hideInMenu": false,
+      "hideChildrenInMenu": false,
+      "hideInBreadcrumb": false,
+      "hideInTab": false,
+      "order": 30
+    },
+    "id": 35,
+    "pid": 0,
+    "type": "catalog",
+    "name": "SafeguardSetting",
+    "path": "/safeguard",
+    "status": 1,
+    "children": [
+      {
+        "meta": {
+          "title": "safeguard.configOption.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": true,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 31
+        },
+        "id": 41,
+        "pid": 35,
+        "type": "menu",
+        "name": "SafeguardConfigOption",
+        "path": "/safeguard/config_option",
+        "component": "/safeguard/config-option/list",
+        "authCode": "admin:safeguard:configOption:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.create",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 42,
+            "pid": 41,
+            "type": "button",
+            "name": "SafeguardConfigOptionCreate",
+            "authCode": "admin:safeguard:configOption:add",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.edit",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 43,
+            "pid": 41,
+            "type": "button",
+            "name": "SafeguardConfigOptionEdit",
+            "authCode": "admin:safeguard:configOption:update",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 44,
+            "pid": 41,
+            "type": "button",
+            "name": "SafeguardConfigOptionDelete",
+            "authCode": "admin:safeguard:configOption:delete",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "safeguard.config.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 31
+        },
+        "id": 36,
+        "pid": 35,
+        "type": "menu",
+        "name": "SafeguardConfig",
+        "path": "/safeguard/config",
+        "component": "/safeguard/config/list",
+        "authCode": "admin:safeguard:config:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.edit",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 37,
+            "pid": 36,
+            "type": "button",
+            "name": "SafeguardConfigEdit",
+            "authCode": "admin:safeguard:config:update",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 38,
+            "pid": 36,
+            "type": "button",
+            "name": "SafeguardConfigDelete",
+            "authCode": "admin:safeguard:config:delete",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "safeguard.config.submitTitle",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 39,
+            "pid": 36,
+            "type": "button",
+            "name": "SafeguardConfigSaveOption",
+            "authCode": "admin:safeguard:config:save_option",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.create",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 40,
+            "pid": 36,
+            "type": "button",
+            "name": "SafeguardConfigCreate",
+            "authCode": "admin:safeguard:config:add",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "safeguard.dictOption.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": true,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 32
+        },
+        "id": 49,
+        "pid": 35,
+        "type": "menu",
+        "name": "SafeguardDictOptionList",
+        "path": "/safeguard/dict_option",
+        "component": "/safeguard/dict-option/list",
+        "authCode": "admin:safeguard:dictOption:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.create",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 50,
+            "pid": 49,
+            "type": "button",
+            "name": "SafeguardDictOptionCreate",
+            "authCode": "admin:safeguard:dictOption:add",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.edit",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 51,
+            "pid": 49,
+            "type": "button",
+            "name": "SafeguardDictOptionEdit",
+            "authCode": "admin:safeguard:dictOption:update",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 52,
+            "pid": 49,
+            "type": "button",
+            "name": "SafeguardDictOptionDelete",
+            "authCode": "admin:safeguard:dictOption:delete",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "safeguard.dict.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 32
+        },
+        "id": 45,
+        "pid": 35,
+        "type": "menu",
+        "name": "SafeguardDict",
+        "path": "/safeguard/dict",
+        "component": "/safeguard/dict/list",
+        "authCode": "admin:safeguard:dict:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 48,
+            "pid": 45,
+            "type": "button",
+            "name": "SafeguardDictDelete",
+            "authCode": "admin:safeguard:dict:delete",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.create",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 46,
+            "pid": 45,
+            "type": "button",
+            "name": "SafeguardDictCreate",
+            "authCode": "admin:safeguard:dict:add",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.edit",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 47,
+            "pid": 45,
+            "type": "button",
+            "name": "SafeguardDictEdit",
+            "authCode": "admin:safeguard:dict:update",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "safeguard.attachment.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 33
+        },
+        "id": 53,
+        "pid": 35,
+        "type": "menu",
+        "name": "SafeguardAttachment",
+        "path": "/safeguard/attachment",
+        "component": "/safeguard/attachment/list",
+        "authCode": "admin:safeguard:attachment:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.edit",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 54,
+            "pid": 53,
+            "type": "button",
+            "name": "SafeguardAttachmentEdit",
+            "authCode": "admin:safeguard:attachment:update",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "page.common.editMore",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 55,
+            "pid": 53,
+            "type": "button",
+            "name": "SafeguardAttachmentEditMore",
+            "authCode": "admin:safeguard:attachment:batch_update",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 56,
+            "pid": 53,
+            "type": "button",
+            "name": "SafeguardAttachmentDelete",
+            "authCode": "admin:safeguard:attachment:delete",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "safeguard.database.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 34
+        },
+        "id": 57,
+        "pid": 35,
+        "type": "menu",
+        "name": "SafeguardDatabase",
+        "path": "/safeguard/database",
+        "component": "/safeguard/database/list",
+        "authCode": "admin:safeguard:database:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 58,
+            "pid": 57,
+            "type": "button",
+            "name": "SafeguardDatabaseDelete",
+            "authCode": "admin:safeguard:database:delete",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "safeguard.database.schema",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 59,
+            "pid": 57,
+            "type": "button",
+            "name": "SafeguardDataBaseSchema",
+            "authCode": "admin:safeguard:database:schema",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.edit",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 60,
+            "pid": 57,
+            "type": "button",
+            "name": "SafeguardDatabaseEdit",
+            "authCode": "admin:safeguard:database:update",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "common.create",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 61,
+            "pid": 57,
+            "type": "button",
+            "name": "SafeguardDatabaseCreate",
+            "authCode": "admin:safeguard:database:add",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "safeguard.monitor.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 34
+        },
+        "id": 67,
+        "pid": 35,
+        "type": "menu",
+        "name": "SafeguardMonitor",
+        "path": "/safeguard/monitor",
+        "component": "/safeguard/monitor/list",
+        "authCode": "admin:safeguard:monitor:get",
+        "status": 1,
+        "children": []
+      },
+      {
+        "meta": {
+          "title": "safeguard.mail.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 35
+        },
+        "id": 64,
+        "pid": 35,
+        "type": "menu",
+        "name": "SafeguardMail",
+        "path": "/safeguard/mail",
+        "component": "/safeguard/mail/list",
+        "authCode": "admin:safeguard:mail:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 65,
+            "pid": 64,
+            "type": "button",
+            "name": "SafeguardMailDelete",
+            "authCode": "admin:safeguard:mail:delete",
+            "status": 1,
+            "children": []
+          },
+          {
+            "meta": {
+              "title": "safeguard.mail.sendText",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 66,
+            "pid": 64,
+            "type": "button",
+            "name": "SafeguardMailSend",
+            "authCode": "admin:safeguard:mail:send",
+            "status": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "meta": {
+          "title": "safeguard.log.menuTitle",
+          "keepAlive": false,
+          "affixTab": false,
+          "hideInMenu": false,
+          "hideChildrenInMenu": false,
+          "hideInBreadcrumb": false,
+          "hideInTab": false,
+          "order": 99
+        },
+        "id": 62,
+        "pid": 35,
+        "type": "menu",
+        "name": "SafeguardLog",
+        "path": "/safeguard/log",
+        "component": "/safeguard/log/list",
+        "authCode": "admin:safeguard:log:list",
+        "status": 1,
+        "children": [
+          {
+            "meta": {
+              "title": "common.delete",
+              "keepAlive": false,
+              "affixTab": false,
+              "hideInMenu": false,
+              "hideChildrenInMenu": false,
+              "hideInBreadcrumb": false,
+              "hideInTab": false,
+              "order": 0
+            },
+            "id": 63,
+            "pid": 62,
+            "type": "button",
+            "name": "SafeguardLogDelete",
+            "authCode": "admin:safeguard:log:delete",
+            "status": 1,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]
