@@ -5,6 +5,10 @@
       "path": "apps/backend-mock"
     },
     {
+      "name": "@cdyun/web-admin",
+      "path": "apps/web-admin"
+    },
+    {
       "name": "@vben/web-antdv-next",
       "path": "apps/web-antdv-next"
     },

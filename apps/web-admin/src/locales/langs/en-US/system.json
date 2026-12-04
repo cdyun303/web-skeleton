@@ -1,0 +1,79 @@
+{
+  "menuTitle": "System Management",
+  "crontab": {
+    "menuTitle": "Scheduled Tasks",
+    "sectionTitle": "Task",
+    "listTitle": "Task List"
+  },
+  "dept": {
+    "menuTitle": "Department Management",
+    "sectionTitle": "Department",
+    "listTitle": "Department List",
+    "name": "Department Name",
+    "pid": "Parent Department"
+  },
+  "menu": {
+    "menuTitle": "Menu Management",
+    "sectionTitle": "Menu",
+    "listTitle": "Menu List",
+    "activeIcon": "Active Icon",
+    "activePath": "Active Path",
+    "activePathHelp": "The menu path to activate when navigating to this route.\nSpecify an active path when the menu is not shown in the navigation menu",
+    "activePathMustExist": "No valid menu found for this path",
+    "addChildren": "Add Child",
+    "advancedSettings": "Other Settings",
+    "affixTab": "Affix Tab",
+    "authCode": "Permission Code",
+    "badge": "Badge Content",
+    "badgeType": {
+      "dot": "Dot",
+      "none": "None",
+      "normal": "Text",
+      "title": "Badge Type"
+    },
+    "badgeVariants": "Badge Style",
+    "component": "Page Component",
+    "hideChildrenInMenu": "Hide Children in Menu",
+    "hideInBreadcrumb": "Hide in Breadcrumb",
+    "hideInMenu": "Hide in Menu",
+    "hideInTab": "Hide in Tab Bar",
+    "icon": "Icon",
+    "keepAlive": "Keep Tab Alive",
+    "linkSrc": "Link URL",
+    "name": "Route Name",
+    "title": "Menu Title",
+    "parent": "Parent Menu",
+    "path": "Route Path",
+    "typeButton": "Button",
+    "typeCatalog": "Catalog",
+    "typeEmbedded": "Embedded",
+    "typeLink": "External Link",
+    "typeMenu": "Menu"
+  },
+  "role": {
+    "menuTitle": "Role Management",
+    "sectionTitle": "Role",
+    "listTitle": "Role List",
+    "permBtn": "Authorize",
+    "roleRules": "Permission List",
+    "pid": "Parent",
+    "title": "Name",
+    "name": "Code"
+  },
+  "user": {
+    "menuTitle": "User Management",
+    "sectionTitle": "User",
+    "listTitle": "User List",
+    "deptPlaceholder": "Please select a department",
+    "userStatus1": "Active",
+    "userStatus2": "Disabled",
+    "userStatus3": "Frozen",
+    "userName": "Username",
+    "realName": "Real Name",
+    "nickname": "Nickname",
+    "password": "Password",
+    "phone": "Phone Number",
+    "email": "Email",
+    "summary": "Bio"
+  }
+}

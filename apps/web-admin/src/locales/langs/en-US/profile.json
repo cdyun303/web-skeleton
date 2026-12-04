@@ -1,0 +1,32 @@
+{
+  "menuTitle": "Profile",
+  "user": {
+    "menuTitle": "Basic Information",
+    "submitTitle": "Update Basic Information"
+  },
+  "security": {
+    "menuTitle": "Security Settings",
+    "submitTitle": "Update Password",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordTip": "Please enter the confirmation password!",
+    "nEqPasswordTip": "The two passwords do not match!",
+    "newPassword": "New Password",
+    "newPasswordTip": "Please enter a new password",
+    "pageDesc": "You will be logged out automatically after the password is changed!",
+    "pageTitle": "Change Current User Password",
+    "password": "Current Password",
+    "passwordStrength": "Use 6 or more characters with a mix of letters, numbers & symbols",
+    "passwordTip": "Please enter the current password"
+  },
+  "log": {
+    "menuTitle": "Behavior Log",
+    "pageDesc": "Records all operations of this account to help identify abnormal operations."
+  },
+  "notice": {
+    "menuTitle": "Site Notifications",
+    "readBtn": "Mark All as Read",
+    "enabled": "Unread",
+    "disabled": "Read",
+    "title": "Title"
+  }
+}

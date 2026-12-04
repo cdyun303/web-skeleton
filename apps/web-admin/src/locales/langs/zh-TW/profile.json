@@ -1,0 +1,32 @@
+{
+  "menuTitle": "個人中心",
+  "user": {
+    "menuTitle": "基本資訊",
+    "submitTitle": "更新基本資訊"
+  },
+  "security": {
+    "menuTitle": "安全設定",
+    "submitTitle": "更新密碼",
+    "confirmPassword": "確認密碼",
+    "confirmPasswordTip": "請輸入確認密碼!",
+    "nEqPasswordTip": "兩次輸入的密碼不一致!",
+    "newPassword": "新密碼",
+    "newPasswordTip": "請輸入新密碼",
+    "pageDesc": "修改成功後會自動登出目前登入！",
+    "pageTitle": "修改目前使用者密碼",
+    "password": "目前密碼",
+    "passwordStrength": "使用 6 個或更多字元，混合字母、數字和符號",
+    "passwordTip": "請輸入目前密碼"
+  },
+  "log": {
+    "menuTitle": "行為日誌",
+    "pageDesc": "記錄了本帳號的所有操作行為，便於查看是否有異常操作。"
+  },
+  "notice": {
+    "menuTitle": "站內通知",
+    "readBtn": "一鍵已讀",
+    "enabled": "未讀",
+    "disabled": "已讀",
+    "title": "標題"
+  }
+}

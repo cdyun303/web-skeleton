@@ -1,0 +1,96 @@
+import type { VxeTableGridColumns } from '#/adapter/vxe-table';
+import type { SystemType } from '#/api/system';
+
+import { $t } from '#/locales';
+
+export function getMenuTypeOptions() {
+  return [
+    {
+      color: 'processing',
+      label: $t('system.menu.typeCatalog'),
+      value: 'catalog',
+    },
+    { color: 'default', label: $t('system.menu.typeMenu'), value: 'menu' },
+    { color: 'error', label: $t('system.menu.typeButton'), value: 'button' },
+    {
+      color: 'success',
+      label: $t('system.menu.typeEmbedded'),
+      value: 'embedded',
+    },
+    { color: 'warning', label: $t('system.menu.typeLink'), value: 'link' },
+  ];
+}
+
+export function useColumns(): VxeTableGridColumns<SystemType.SystemMenu> {
+  return [
+    {
+      align: 'left',
+      field: 'meta.title',
+      slots: { default: 'title' },
+      title: $t('system.menu.title'),
+      treeNode: true,
+      width: 160,
+    },
+    {
+      align: 'center',
+      field: 'meta.order',
+      title: $t('page.common.order'),
+      width: 60,
+    },
+    {
+      align: 'center',
+      cellRender: { name: 'CellTag', options: getMenuTypeOptions() },
+      field: 'type',
+      title: $t('page.common.type'),
+      width: 100,
+    },
+    {
+      align: 'left',
+      field: 'authCode',
+      title: $t('system.menu.authCode'),
+      width: 260,
+    },
+    {
+      align: 'left',
+      field: 'path',
+      title: $t('system.menu.path'),
+      width: 200,
+    },
+
+    {
+      align: 'left',
+      field: 'component',
+      formatter: ({ row }) => {
+        switch (row.type) {
+          case 'catalog':
+          case 'menu': {
+            return row.component ?? '';
+          }
+          case 'embedded': {
+            return row.meta?.iframeSrc ?? '';
+          }
+          case 'link': {
+            return row.meta?.link ?? '';
+          }
+        }
+        return '';
+      },
+      minWidth: 200,
+      title: $t('system.menu.component'),
+    },
+    {
+      cellRender: { name: 'CellDict', props: { code: 'common_status' } },
+      field: 'status',
+      title: $t('page.common.status'),
+      width: 100,
+    },
+    {
+      field: 'operation',
+      title: $t('page.common.operation'),
+      align: 'center',
+      fixed: 'right',
+      width: 200,
+      slots: { default: 'opAction' },
+    },
+  ];
+}

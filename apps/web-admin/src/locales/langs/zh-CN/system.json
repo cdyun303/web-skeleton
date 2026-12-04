@@ -1,0 +1,79 @@
+{
+  "menuTitle": "系统管理",
+  "crontab": {
+    "menuTitle": "定时任务",
+    "sectionTitle": "任务",
+    "listTitle": "任务列表"
+  },
+  "dept": {
+    "menuTitle": "部门管理",
+    "sectionTitle": "部门",
+    "listTitle": "部门列表",
+    "name": "部门名称",
+    "pid": "上级部门"
+  },
+  "menu": {
+    "menuTitle": "菜单管理",
+    "sectionTitle": "菜单",
+    "listTitle": "菜单列表",
+    "activeIcon": "激活图标",
+    "activePath": "激活路径",
+    "activePathHelp": "跳转到当前路由时，需要激活的菜单路径。\n当不在导航菜单中显示时，需要指定激活路径",
+    "activePathMustExist": "该路径未能找到有效的菜单",
+    "addChildren": "新增下级",
+    "advancedSettings": "其它设置",
+    "affixTab": "固定在标签",
+    "authCode": "权限标识",
+    "badge": "徽章内容",
+    "badgeType": {
+      "dot": "点",
+      "none": "无",
+      "normal": "文字",
+      "title": "徽标类型"
+    },
+    "badgeVariants": "徽标样式",
+    "component": "页面组件",
+    "hideChildrenInMenu": "隐藏子菜单",
+    "hideInBreadcrumb": "在面包屑中隐藏",
+    "hideInMenu": "隐藏菜单",
+    "hideInTab": "在标签栏中隐藏",
+    "icon": "图标",
+    "keepAlive": "缓存标签页",
+    "linkSrc": "链接地址",
+    "name": "路由命名",
+    "title": "菜单标题",
+    "parent": "上级菜单",
+    "path": "路由地址",
+    "typeButton": "按钮",
+    "typeCatalog": "目录",
+    "typeEmbedded": "内嵌",
+    "typeLink": "外链",
+    "typeMenu": "菜单"
+  },
+  "role": {
+    "menuTitle": "角色管理",
+    "sectionTitle": "角色",
+    "listTitle": "角色列表",
+    "permBtn": "授权",
+    "roleRules": "权限列表",
+    "pid": "父级",
+    "title": "名称",
+    "name": "标识"
+  },
+  "user": {
+    "menuTitle": "用户管理",
+    "sectionTitle": "用户",
+    "listTitle": "用户列表",
+    "deptPlaceholder": "请选择部门",
+    "userStatus1": "正常",
+    "userStatus2": "已停用",
+    "userStatus3": "已冻结",
+    "userName": "用户名",
+    "realName": "真实姓名",
+    "nickname": "昵称",
+    "password": "密码",
+    "phone": "手机号码",
+    "email": "电子邮箱",
+    "summary": "个人简介"
+  }
+}

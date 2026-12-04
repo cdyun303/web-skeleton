@@ -1,0 +1,32 @@
+{
+  "menuTitle": "个人中心",
+  "user": {
+    "menuTitle": "基本信息",
+    "submitTitle": "更新基本信息"
+  },
+  "security": {
+    "menuTitle": "安全设置",
+    "submitTitle": "更新密码",
+    "confirmPassword": "确认密码",
+    "confirmPasswordTip": "请输入确认密码!",
+    "nEqPasswordTip": "两次输入的密码不一致!",
+    "newPassword": "新密码",
+    "newPasswordTip": "请输入新密码",
+    "pageDesc": "修改成功后会自动退出当前登录！",
+    "pageTitle": "修改当前用户密码",
+    "password": "当前密码",
+    "passwordStrength": "使用 6 个或更多字符，混合字母、数字和符号",
+    "passwordTip": "请输入当前密码"
+  },
+  "log": {
+    "menuTitle": "行为日志",
+    "pageDesc": "记录了本账号的所有操作行为，便于查看是否存在异常操作。"
+  },
+  "notice": {
+    "menuTitle": "站内通知",
+    "readBtn": "一键已读",
+    "enabled": "未读",
+    "disabled": "已读",
+    "title": "标题"
+  }
+}
